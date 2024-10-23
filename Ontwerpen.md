@@ -1,0 +1,14 @@
+### Aanpak
+Bedenk en teken een titel voor jouw tekening.
+
+Werk de tekening verder uit: dus verwerk de informatie van de post-its in je tekening of maak een nieuwe tekening, bijvoorbeeld aan de hand van een metafoor -zie de onderstaande metafoorkaarten voor inspiratie- waarin je het volgende toepast:
+
+Een typo-plan. Bedenk van tevoren welke letters je gebruikt voor welke informatie.
+
+Een titel
+
+Een kleuren-plan: Bedenk van tevoren welke kleuren je gebruikt voor welke informatie.
+
+Kleur (maximaal twee en functioneel, volgens het kleuren-plan toegepast).
+
+Visuele hierarchie, bijvoorbeeld in typografie (volgens het typo-plan).
